@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Lazy Cafe</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Floating Coffee Beans -->
+    <div class="beans">
+        <span>●</span>
+        <span>●</span>
+        <span>●</span>
+        <span>●</span>
+        <span>●</span>
+    </div>
+
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="logo.jpeg" alt="The Lazy Cafe">
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">Our Story</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#visit">Visit Us</a>
+        </nav>
+
+        <button class="reserve-btn" onclick="openBooking()">
+            Reserve a Table
+        </button>
+
+        <button class="menu-btn" onclick="toggleMenu()">
+            ☰
+        </button>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="location">
+                ● MICO LAYOUT
+            </p>
+
+            <h1>
+                Good coffee.
+                <br>
+                <span>Slow moments.</span>
+            </h1>
+
+            <p class="hero-description">
+                A cozy little corner for big conversations,
+                warm cups and food worth staying for.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#menu" class="main-btn">
+                    Explore Menu →
+                </a>
+
+                <a href="#visit" class="second-btn">
+                    Find Us
+                </a>
+
+            </div>
+
+            <div class="mini-info">
+
+                <div class="mini-icons">
+                    ☕
+                    ♡
+                    ✦
+                </div>
+
+                <div>
+                    <b>Made with care</b>
+                    <br>
+                    <small>coffee • bites • cozy vibes</small>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- COFFEE CUP -->
+
+        <div class="coffee-animation">
+
+            <div class="steam steam1"></div>
+            <div class="steam steam2"></div>
+
+            <div class="cup">
+
+                <div class="coffee">
+                    ♥
+                </div>
+
+                <div class="cup-body"></div>
+
+                <div class="handle"></div>
+
+            </div>
+
+            <div class="saucer"></div>
+
+            <div class="floating-bean bean1">
+                ●
+            </div>
+
+            <div class="floating-bean bean2">
+                ●
+            </div>
+
+            <div class="cute-note">
+                your
+                <br>
+                <b>happy place</b>
+                ✦
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MOVING TEXT -->
+
+    <div class="moving-text">
+
+        FRESHLY BREWED
+
+        <span>✦</span>
+
+        BAKED WITH LOVE
+
+        <span>✦</span>
+
+        GOOD VIBES ONLY
+
+        <span>✦</span>
+
+        FRESHLY BREWED
+
+    </div>
+
+
+    <!-- ABOUT -->
+
+    <section class="about section" id="about">
+
+        <p class="small-title">
+            01 — A LITTLE ABOUT US
+        </p>
+
+        <div class="about-content">
+
+            <h2>
+                Come for the coffee,
+                <br>
+                <i>stay for the feeling.</i>
+            </h2>
+
+            <div class="about-text">
+
+                <p>
+                    At The Lazy Cafe, there is no rush.
+                    Just aromatic coffee, little bites,
+                    warm desserts and a table waiting
+                    for your stories.
+                </p>
+
+                <p>
+                    Whether it is a quick morning cup
+                    or an evening that accidentally lasts
+                    three hours — you belong here.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MENU -->
+
+    <section class="menu-section section" id="menu">
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="small-title">
+                    02 — OUR FAVOURITES
+                </p>
+
+                <h2>
+                    A menu made for
+                    <i>lingering.</i>
+                </h2>
+
+            </div>
+
+
+            <div class="filters">
+
+                <button class="filter active" onclick="filterMenu('all')">
+                    All
+                </button>
+
+                <button class="filter" onclick="filterMenu('coffee')">
+                    Coffee
+                </button>
+
+                <button class="filter" onclick="filterMenu('bites')">
+                    Bites
+                </button>
+
+                <button class="filter" onclick="filterMenu('sweet')">
+                    Sweet
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="menu-grid">
+
+
+            <!-- COFFEE -->
+
+            <div class="menu-card coffee-card" data-category="coffee">
+
+                <div class="food-image">
+
+                    <img src="Coffee And Affogato.jpeg" alt="Coffee">
+
+                    <span>
+                        Hot
+                    </span>
+
+                </div>
+
+                <div class="food-info">
+
+                    <h3>
+                        Coffee And Affogato 
+                    </h3>
+
+                    <p>
+                        Silky foam • rich roast • cinnamon dust
+                    </p>
+
+                    <strong>
+                        
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- ICED COFFEE -->
+
+            <div class="menu-card coffee-card" data-category="coffee">
+
+                <div class="food-image">
+
+                    <img src="Burger and Pizza.jpeg" alt="Iced Coffee">
+
+                    <span>
+                        Hot
+                    </span>
+
+                </div>
+
+                <div class="food-info">
+
+                    <h3>
+                        Burger And Pizza
+                    </h3>
+
+                    <p>
+                        Hot Cheesy
+                    </p>
+
+                    <strong>
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- BURGER -->
+
+            <div class="menu-card" data-category="bites">
+
+                <div class="food-image">
+
+                    <img src="Cookies.jpeg" alt="Burger">
+
+                    <span>
+                        BITES
+                    </span>
+
+                </div>
+
+                <div class="food-info">
+
+                    <h3>
+                        Lazy Mini Cookies
+                    </h3>
+
+                    <p>
+                        Chrunchy &Sweet
+                    </p>
+
+                    <strong>
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- CHOCOLATE -->
+
+            <div class="menu-card" data-category="sweet">
+
+                <div class="food-image">
+
+                    <img src="Juice And Mocktail.jpeg" alt="Chocolate Dessert">
+
+                    <span>
+                        Drinks
+                    </span>
+
+                </div>
+
+                <div class="food-info">
+
+                    <h3>
+                        Lazy Drinks
+                    </h3>
+
+                    <p>
+                        Soft Drinks For Mind Refresing
+                    </p>
+
+                    <strong>
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- CROISSANT -->
+
+            <div class="menu-card" data-category="sweet">
+
+                <div class="food-image">
+
+                    <img src="Shorts and Shakes.jpeg" alt="Shorts">
+
+                    <span>
+                        Drinks
+                    </span>
+
+                </div>
+
+                <div class="food-info">
+
+                    <h3>
+                        Shorts And Shakes
+                    </h3>
+
+                    <p>
+                        Awesome Drinks From Us
+                    </p>
+
+                    <strong>
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COFFEE BEAN SECTION -->
+
+    <section class="coffee-break">
+
+        <div class="orbit orbit1"></div>
+
+        <div class="orbit orbit2"></div>
+
+        <div class="coffee-symbol">
+            ☕
+        </div>
+
+        <p>
+            ONE CUP AT A TIME
+        </p>
+
+    </section>
+
+
+    <!-- GALLERY -->
+
+    <section class="gallery section" id="gallery">
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="small-title">
+                    03 — FROM OUR LITTLE CORNER
+                </p>
+
+                <h2>
+                    Eat. Sip.
+                    <i>Repeat.</i>
+                </h2>
+
+            </div>
+
+            <p class="gallery-text">
+                A few things that make us smile.
+            </p>
+
+        </div>
+
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+
+                <img src="capuccino.jpg">
+
+                <p>
+                    Coffee mornings ☕
+                </p>
+
+            </div>
+
+
+            <div class="gallery-item big">
+
+                <img src="pizza.webp">
+
+                <p>
+                    Something spicy for later ♡
+                </p>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img src="cookies.webp">
+
+                <p>
+                    Little bites, big happiness
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VISIT -->
+
+    <section class="visit section" id="visit">
+
+        <div class="visit-box">
+
+            <div class="visit-content">
+
+                <p class="small-title">
+                    04 — COME SAY HI
+                </p>
+
+                <h2>
+                    Your table is
+                    <br>
+                    <i>waiting.</i>
+                </h2>
+
+                <p>
+                    Find us at MICO LAYOUT.
+                    Bring your favourite person, your laptop,
+                    or absolutely nothing.
+                </p>
+
+
+                <div class="details">
+
+                    <div>
+                        <span>⌖</span>
+
+                        <p>
+                            <b>MICO LAYOUT</b>
+                            <br>
+                            Bengaluru, Karnataka
+                        </p>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>◷</span>
+
+                        <p>
+                            <b>Open Daily</b>
+                            <br>
+                            9:00 AM — 10:30 
+                            Contact:84318 56865
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <button class="main-btn light"
+                    onclick="openBooking()">
+
+                    Reserve a Table →
+
+                </button>
+
+            </div>
+
+
+            <div class="logo-circle">
+
+                <img
+                    src="logo.jpeg"
+                    alt="Lazy Cafe Logo">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-logo">
+
+            <img src="logo.jpeg">
+
+            <p>
+                Made for slow mornings &
+                late conversations.
+            </p>
+
+        </div>
+
+        <div>
+
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#visit">Visit</a>
+
+        </div>
+
+        <p>
+            © 2026 The Lazy Cafe
+        </p>
+
+    </footer>
+
+
+    <!-- BOOKING POPUP -->
+
+    <div class="modal" id="bookingModal">
+
+        <div class="modal-box">
+
+            <button
+                class="close"
+                onclick="closeBooking()">
+
+                ×
+
+            </button>
+
+            <div class="modal-icon">
+                ☕
+            </div>
+
+            <p class="small-title">
+                A COZY TABLE FOR YOU
+            </p>
+
+            <h2>
+                Reserve your
+                <i>spot.</i>
+            </h2>
+
+            <p>
+                Leave your details and
+                we'll be ready to welcome you.
+            </p>
+
+
+            <form id="bookingForm">
+
+                <input
+                    type="text"
+                    placeholder="Your name"
+                    required>
+
+                <input
+                    type="tel"
+                    placeholder="Phone number"
+                    required>
+
+                <input
+                    type="date"
+                    required>
+
+                <select>
+
+                    <option>
+                        2 people
+                    </option>
+
+                    <option>
+                        3 people
+                    </option>
+
+                    <option>
+                        4 people
+                    </option>
+
+                    <option>
+                        5+ people
+                    </option>
+
+                </select>
+
+                <button
+                    class="main-btn"
+                    type="submit">
+
+                    Send Reservation ♥
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
